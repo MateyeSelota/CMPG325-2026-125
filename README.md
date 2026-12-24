@@ -74,3 +74,5 @@ Security policies are enforced at the Router `R1` subinterface level:
 | **T15** | NVRAM | Run `copy running-config startup-config` | Configuration written to startup memory | **PASS** |
 
 ---
+
+Presentation video: https://drive.google.com/file/d/1ZtaXwAtKcYIisd65BfA9Kq2b2linCdX3/view?usp=drivesdk
